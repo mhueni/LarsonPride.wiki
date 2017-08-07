@@ -1,5 +1,5 @@
-A team of three Zurich hackers dedicated to creating the most sophisticated LED control app for the SHA badge since August 5th 2017
+Welcome to the Larson Pride SHA2017 badge egg development repository!
 
-* [[Introduction|intro]]
+* [[About|about]]
 * [[Usage|usage]]
 * [[Dev Talk|dev]]
