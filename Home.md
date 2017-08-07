@@ -10,6 +10,10 @@ Since it was the weekend of the Amsterdam Gay Pride Parade, and as a tribute to 
 
 Finally, we tried to implement a somewhat useable UI and some nice home screens to make get a bit closer to becoming one of the top grossing killer apps of the event.
 
+## Installation and usage
+Install from Category Event Related -> Larson Pride
+See [Usage|Usage] for installation and usage instructions
+
 ## One more thing
 If you're interested in general badge egg download statistics (i.e. top grossing apps in the Hatchery), check `tools/watch_download_counter.py` to get an overview of download counts on all eggs in the hatchery
 
