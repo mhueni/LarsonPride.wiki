@@ -1,4 +1,4 @@
-# SHA2017 Larson Pride badge egg
+# Larson Pride egg for the SHA2017 badge
 
 ## Installation and usage
 See [Usage](../Usage) for detailed installation and usage instructions
