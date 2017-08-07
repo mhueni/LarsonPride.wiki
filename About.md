@@ -9,3 +9,5 @@ Finally, we tried to implement a somewhat useable UI and some nice home screens 
 
 ## One more thing
 Oh, and if you're interested in general badge egg download statistics, check `tools/watch_download_counter.py` to get an overview of download counts on all eggs in the hatchery
+
+Enjoy!
