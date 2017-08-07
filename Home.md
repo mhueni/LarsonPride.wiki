@@ -5,7 +5,7 @@ Your all-in-one SHA2017 Colors, Pride, Torchlight and Knight Rider LED controlle
 See [Usage](https://github.com/mhueni/LarsonPride/wiki/Usage) for detailed installation and usage instructions
 
 ## About us
-A team of three Zurich hackers dedicated to creating the most sophisticated LED control app for the SHA badge, since August 5th 2017!
+A team of Zurich hackers dedicated to creating the most sophisticated LED control app for the SHA badge, since August 5th 2017!
 
 ## History
 Whenever there's something with a bunch of LEDs, implementing a Larson scanner (Knight Rider style KITT effect) is usually a good starting point.
