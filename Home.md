@@ -1,4 +1,4 @@
-# Larson Pride egg for the SHA2017 badge
+# The LED Swiss Army Knife for the SHA2017 badge
 
 ## Installation and usage
 See [Usage](https://github.com/mhueni/LarsonPride/wiki/Usage) for detailed installation and usage instructions
