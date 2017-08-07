@@ -1,7 +1,7 @@
 # Larson Pride egg for the SHA2017 badge
 
 ## Installation and usage
-See [Usage](../Usage) for detailed installation and usage instructions
+See [Usage](https://github.com/mhueni/LarsonPride/wiki/Usage) for detailed installation and usage instructions
 
 ## About us
 A team of three Zurich hackers dedicated to creating the most sophisticated LED control app for the SHA badge, since August 5th 2017!
