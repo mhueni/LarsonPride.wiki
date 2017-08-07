@@ -1,11 +1,11 @@
 # Larson Pride
-Your all-in-one 'Swiss Army Knife' LED controller egg for the SHA2017 badge: 
+Your all-in-one 'Swiss Army Knife' LED controller egg for the SHA2017 badge, now including the following modes: 
 * SHA2017 Colors
 * OHM2013
 * Amsterdam Pride
 * Knight Rider
 * Torchlight
-* and others
+* and more!
 
 ## Installation and usage
 See [Usage](https://github.com/mhueni/LarsonPride/wiki/Usage) for detailed installation and usage instructions
