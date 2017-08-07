@@ -2,6 +2,7 @@
 
 ## Installation and usage
 Install from Category 'Event Related' -> 'Larson Pride'
+
 See [Usage](../Usage) for detailed installation and usage instructions
 
 ## About us
