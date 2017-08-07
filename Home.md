@@ -2,8 +2,8 @@
 Your all-in-one 'Swiss Army Knife' LED controller egg for the SHA2017 badge, now including the following modes: 
 * SHA2017 Colors
 * Amsterdam Pride
-* OHM2013
-* Knight Rider
+* OHM2013 Theme
+* Knight Rider (KITT / KARR)
 * Torchlight
 * and more!
 
