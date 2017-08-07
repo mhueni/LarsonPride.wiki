@@ -1,4 +1,4 @@
-Dedicated to creating the most awesome blinking app for the SHA badge since August 5th 2017
+Dedicated to creating the most LED control app for the SHA badge since August 5th 2017
 
 * [[Introduction|intro]]
 * [[Usage|usage]]
