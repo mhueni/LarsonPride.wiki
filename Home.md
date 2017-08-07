@@ -1,5 +1,5 @@
 # Larson Pride
-* Your all-in-one SHA2017 Colors, Pride, Torchlight and Knight Rider LED mode egg!
+Your all-in-one SHA2017 Colors, Pride, Torchlight and Knight Rider LED controller 'egg' for the SHA2017 badge!
 
 ## Installation and usage
 See [Usage](https://github.com/mhueni/LarsonPride/wiki/Usage) for detailed installation and usage instructions
